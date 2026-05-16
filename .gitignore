@@ -1,0 +1,12 @@
+target/
+
+# Local plugin runtime files
+/config.yml
+/data.yml
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

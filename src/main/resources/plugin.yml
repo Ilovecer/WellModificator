@@ -1,0 +1,26 @@
+name: WellModificator
+version: '${project.version}'
+main: im.com.wellmodificator.WellModificator
+api-version: '1.16'
+description: Temporary access modifiers by amiloxs aka t.me/tgkamiloxs
+website: https://t.me/tgkamiloxs
+softdepend:
+  - Essentials
+  - WellUtils
+  - LuckPerms
+authors:
+  - amiloxs aka t.me/tgkamiloxs
+
+commands:
+  wellmodificator:
+    description: Manage WellModificator items and active modifiers
+    usage: /wellmodificator <give|set|clear|status|list|reload>
+    aliases:
+      - wmod
+      - wmodifier
+    permission: wellmodificator.admin
+
+permissions:
+  wellmodificator.admin:
+    description: Allows managing WellModificator
+    default: op
