@@ -1,17 +1,20 @@
 # WellModificator
 
-WellModificator - Bukkit/Spigot plugin for temporary command access modifiers.
+WellModificator is a Bukkit/Spigot plugin for temporary access modifiers. It gives players special modifier items that grant configured permission nodes for a limited time or forever.
 
-Players activate a modifier item with right click. The plugin opens a confirmation menu, grants the configured permissions, stores the remaining time, and restores active modifiers after reconnect.
+The plugin is made by **amiloxs aka t.me/tgkamiloxs**.
 
 ## Features
 
-- Custom modifier items: material, name, lore, duration and permissions.
-- Confirmation GUI for activation.
-- Shift + right click activation without confirmation.
-- Real remaining time in the active modifier confirmation menu.
+- Custom modifier items with configurable material, name, lore, duration and permissions.
+- Confirmation GUI before activation.
+- Fast activation with Shift + right click.
+- Active modifier menu with live remaining time.
 - Permanent modifiers displayed as `Навсегда`.
 - Re-activation overwrites the current timer instead of stacking time.
+- SQLite storage in `plugins/WellModificator/data.db`.
+- Automatic migration from legacy `data.yml` to SQLite.
+- MiniMessage and legacy color formatting support.
 
 ## Commands
 
@@ -24,11 +27,44 @@ Players activate a modifier item with right click. The plugin opens a confirmati
 /wmod reload
 ```
 
+Aliases:
+
+```text
+/wellmodificator
+/wmodifier
+```
+
+Permission:
+
+```text
+wellmodificator.admin
+```
+
 ## Requirements
 
 - Java 8+
-- Spigot/Paper/Purpur 1.16.5+
-- A plugin that provides the target commands, for example EssentialsX or WellUtils.
+- Spigot, Paper or Purpur 1.16.5+
+- A plugin that provides the target commands and permission nodes, for example EssentialsX, WellUtils or LuckPerms.
+
+## Installation
+
+1. Download `WellModificator-1.0.0.jar` from the latest GitHub Release.
+2. Put the jar into the server `plugins` folder.
+3. Start the server once to generate `config.yml`.
+4. Configure modifier items and permissions in `plugins/WellModificator/config.yml`.
+5. Run `/wmod reload` or restart the server.
+
+## Build
+
+```bash
+mvn -DskipTests clean package
+```
+
+The compiled plugin will be created at:
+
+```text
+target/WellModificator-1.0.0.jar
+```
 
 ## Author
 

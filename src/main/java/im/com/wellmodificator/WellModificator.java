@@ -48,7 +48,7 @@ public final class WellModificator extends JavaPlugin {
         stopTask(menuUpdateTask);
 
         if (activeModifiers != null) {
-            activeModifiers.save();
+            activeModifiers.close();
             activeModifiers.clearAttachments();
         }
     }
